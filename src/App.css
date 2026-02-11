@@ -1,0 +1,82 @@
+#root {
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+  color: #18202a;
+}
+
+.hero {
+  margin-bottom: 1.5rem;
+}
+
+.badge {
+  display: inline-block;
+  margin: 0;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: #d8f3dc;
+  color: #1b4332;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+h1 {
+  margin: 0.75rem 0;
+  font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 0;
+  max-width: 60ch;
+  color: #2d3a46;
+}
+
+.panel {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #dbe2ea;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+ol,
+ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+li + li {
+  margin-top: 0.65rem;
+}
+
+li span {
+  display: block;
+  font-weight: 600;
+}
+
+code {
+  display: inline-block;
+  margin-top: 0.2rem;
+  padding: 0.2rem 0.45rem;
+  border-radius: 7px;
+  background: #f4f7fb;
+  border: 1px solid #e4ebf3;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding-top: 1.25rem;
+  }
+}
